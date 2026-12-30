@@ -1,0 +1,330 @@
+@import 'tailwindcss';
+
+/* ── Personal Finance Tracker — Midnight Teal (default theme; see data/themes) ───────────────── */
+
+:root {
+  --kl-background: #070c0f;
+  --kl-surface: #10181c;
+  --kl-surface-dim: #070c0f;
+  --kl-surface-bright: #182328;
+  --kl-surface-container-lowest: #10181c;
+  --kl-surface-low: #151f24;
+  --kl-surface-container: #182328;
+  --kl-surface-container-high: #1f2d33;
+  --kl-surface-container-highest: #2a3a42;
+  --kl-surface-variant: #1f2d33;
+  --kl-on-surface: #f1f6f8;
+  --kl-on-surface-variant: #94a3ad;
+  --kl-inverse-surface: #f1f6f8;
+  --kl-inverse-on-surface: #10181c;
+  --kl-outline: #2c3b43;
+  --kl-outline-variant: #1e2a30;
+  --kl-surface-tint: #2dd4bf;
+  --kl-primary: #2dd4bf;
+  --kl-on-primary: #04110f;
+  --kl-primary-container: #123b37;
+  --kl-on-primary-container: #5eead4;
+  --kl-inverse-primary: #0f766e;
+  --kl-secondary: #60a5fa;
+  --kl-on-secondary: #06121f;
+  --kl-secondary-container: #12263f;
+  --kl-on-secondary-container: #93c5fd;
+  --kl-tertiary: #818cf8;
+  --kl-on-tertiary: #0b0d24;
+  --kl-tertiary-container: #1e2147;
+  --kl-on-tertiary-container: #c7d2fe;
+  --kl-error: #fb7185;
+  --kl-on-error: #1f0509;
+  --kl-error-container: #35141c;
+  --kl-on-error-container: #fda4af;
+  --kl-primary-fixed: #123b37;
+  --kl-primary-fixed-dim: #0f302d;
+  --kl-on-primary-fixed: #5eead4;
+  --kl-on-primary-fixed-variant: #94a3ad;
+  --kl-secondary-fixed: #12263f;
+  --kl-secondary-fixed-dim: #0f1f33;
+  --kl-on-secondary-fixed: #93c5fd;
+  --kl-on-secondary-fixed-variant: #94a3ad;
+  --kl-tertiary-fixed: #1e2147;
+  --kl-tertiary-fixed-dim: #181b3a;
+  --kl-on-tertiary-fixed: #c7d2fe;
+  --kl-on-tertiary-fixed-variant: #94a3ad;
+  --kl-success: #34d399;
+  --kl-warning: #fbbf24;
+  --kl-info: #94a3ad;
+  --kl-shadow-sm: none;
+  --kl-shadow-lg: 0 16px 40px rgb(0 0 0 / 0.45);
+  --chart-axis: #94a3ad;
+  --chart-grid: rgba(148, 163, 173, 0.16);
+  --chart-cursor-line: rgba(148, 163, 173, 0.4);
+  --chart-active-bar-stroke: rgba(241, 246, 248, 0.25);
+  --chart-active-dot-ring: rgba(241, 246, 248, 0.25);
+  --chart-pie-active-stroke: rgba(241, 246, 248, 0.35);
+  --chart-income: #34d399;
+  --chart-expense: #8494a3;
+  --chart-savings: #2dd4bf;
+  --chart-investment: #60a5fa;
+  --chart-cat-1: #818cf8;
+  --chart-cat-2: #38bdf8;
+  --chart-cat-3: #c084fc;
+  --chart-cat-4: #f0abfc;
+  --chart-cat-5: #a3b8cc;
+  --chart-cat-6: #64748b;
+}
+
+
+@theme {
+  --font-sans: 'Manrope', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Manrope', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Manrope', 'Inter', ui-monospace, monospace;
+
+  --color-background: var(--kl-background);
+  --color-surface: var(--kl-surface);
+  --color-surface-dim: var(--kl-surface-dim);
+  --color-surface-bright: var(--kl-surface-bright);
+  --color-surface-container-lowest: var(--kl-surface-container-lowest);
+  --color-surface-low: var(--kl-surface-low);
+  --color-surface-container: var(--kl-surface-container);
+  --color-surface-container-high: var(--kl-surface-container-high);
+  --color-surface-container-highest: var(--kl-surface-container-highest);
+  --color-surface-variant: var(--kl-surface-variant);
+  --color-on-surface: var(--kl-on-surface);
+  --color-on-surface-variant: var(--kl-on-surface-variant);
+  --color-inverse-surface: var(--kl-inverse-surface);
+  --color-inverse-on-surface: var(--kl-inverse-on-surface);
+  --color-outline: var(--kl-outline);
+  --color-outline-variant: var(--kl-outline-variant);
+  --color-surface-tint: var(--kl-surface-tint);
+  --color-primary: var(--kl-primary);
+  --color-on-primary: var(--kl-on-primary);
+  --color-primary-container: var(--kl-primary-container);
+  --color-on-primary-container: var(--kl-on-primary-container);
+  --color-inverse-primary: var(--kl-inverse-primary);
+  --color-secondary: var(--kl-secondary);
+  --color-on-secondary: var(--kl-on-secondary);
+  --color-secondary-container: var(--kl-secondary-container);
+  --color-on-secondary-container: var(--kl-on-secondary-container);
+  --color-tertiary: var(--kl-tertiary);
+  --color-on-tertiary: var(--kl-on-tertiary);
+  --color-tertiary-container: var(--kl-tertiary-container);
+  --color-on-tertiary-container: var(--kl-on-tertiary-container);
+  --color-error: var(--kl-error);
+  --color-on-error: var(--kl-on-error);
+  --color-error-container: var(--kl-error-container);
+  --color-on-error-container: var(--kl-on-error-container);
+  --color-success: var(--kl-success);
+  --color-warning: var(--kl-warning);
+  --color-info: var(--kl-info);
+
+  --radius-sm: 0.5rem;
+  --radius: 0.75rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-full: 9999px;
+
+  --spacing-sidebar: 16rem;
+  --spacing-page: 2rem;
+  --spacing-gutter: 1.5rem;
+  --spacing-stack-sm: 0.5rem;
+  --spacing-stack-md: 1rem;
+  --spacing-stack-lg: 1.5rem;
+}
+
+@layer base {
+  html {
+    @apply antialiased;
+    color-scheme: dark;
+  }
+
+  body {
+    @apply m-0 min-h-screen bg-background text-on-surface;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+}
+
+@layer components {
+  .kl-card {
+    @apply border border-outline-variant bg-surface-container-lowest p-5;
+    border-radius: 20px;
+    box-shadow: none;
+  }
+
+  .kl-input {
+    @apply w-full rounded border border-outline bg-surface-low px-3 py-2.5 text-sm text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20;
+  }
+
+  /* Search boxes and filters that sit directly on the page. */
+  .kl-control {
+    @apply h-11 rounded border border-outline-variant bg-surface-container-lowest text-sm text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20;
+  }
+
+  .kl-label {
+    @apply mb-1.5 block text-sm font-medium text-on-surface;
+  }
+
+  .kl-nav-active {
+    @apply bg-primary-container text-on-primary-container;
+  }
+
+  .kl-nav-item {
+    @apply text-on-surface-variant transition-colors hover:bg-surface-container hover:text-on-surface;
+  }
+
+  .kl-badge-success {
+    @apply bg-success/10 text-success tabular-nums;
+  }
+
+  .kl-table-header {
+    @apply text-[11px] font-semibold uppercase leading-4 tracking-[0.05em] text-on-surface-variant;
+  }
+
+  .kl-elevated {
+    @apply rounded-xl border border-outline bg-surface-container-lowest;
+    box-shadow: var(--kl-shadow-lg);
+  }
+}
+
+@layer components {
+  /* The one highlighted card on a page. Always dark, whatever the theme. */
+  .kl-hero {
+    border: 1px solid #1f5a50;
+    border-radius: 24px;
+    color: #f1f6f8;
+    background:
+      radial-gradient(circle at 0% 0%, rgb(45 212 191 / 0.14), transparent 55%),
+      linear-gradient(135deg, #0f3d37 0%, #0e2226 50%, #10181c 100%);
+  }
+
+  .kl-hero-muted {
+    color: #a9bdc2;
+  }
+
+  .kl-hero-action {
+    @apply inline-flex h-11 items-center justify-center gap-2 rounded-full border px-4 text-sm font-semibold transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 sm:h-10;
+    border-color: #26453f;
+    background: rgb(16 24 28 / 0.55);
+    color: #f1f6f8;
+    --tw-ring-color: #2dd4bf;
+  }
+
+  .kl-hero-action:hover {
+    border-color: #2dd4bf;
+  }
+
+  .kl-hero-action-primary {
+    border-color: #2dd4bf;
+    background: #2dd4bf;
+    color: #04110f;
+  }
+
+  .kl-hero-action-primary:hover {
+    background: #5eead4;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-sans);
+  }
+
+  .font-numeric {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .text-headline-page {
+    font-family: var(--font-display);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    letter-spacing: -0.02em;
+  }
+
+  .text-headline-card {
+    font-family: var(--font-display);
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: -0.02em;
+  }
+
+  .text-display-metric {
+    font-family: var(--font-display);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 36px;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .text-display-metric-sm {
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .text-label-caps {
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 16px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+  }
+
+  .text-body-md {
+    font-family: var(--font-sans);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+  }
+
+  .text-table-data {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 18px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .shadow-kl-sm {
+    box-shadow: var(--kl-shadow-sm);
+  }
+
+  .shadow-kl-lg {
+    box-shadow: var(--kl-shadow-lg);
+  }
+
+  @keyframes form-reveal {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .form-reveal {
+    animation: form-reveal 0.28s ease-out forwards;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
